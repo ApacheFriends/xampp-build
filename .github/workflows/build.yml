@@ -111,13 +111,25 @@ jobs:
         with:
           path: /tmp/tarballs/${{ steps.base_tarball.outputs.filename }}
           key: base-tarball-${{ matrix.base_tarball_sha256 }}
-
+      - name: Calculate tarballs cache key
+        id: tarball-key
+        shell: bash
+        env:
+          BASE_URL: ${{ matrix.base_tarball }}
+          BASE_SHA: ${{ matrix.base_tarball_sha256 }}
+          EXTRA_BINARIES: ${{ matrix.extra_binaries }}
+        run: |
+          {
+            echo "$BASE_URL"
+            echo "$BASE_SHA"
+            echo "$EXTRA_BINARIES"
+          } | sha256sum | awk '{print "key=tarballs-${{ matrix.os }}-" $1}' >> "$GITHUB_OUTPUT"
       - name: Cache tarballs
         id: cache-tarballs
         uses: actions/cache@v5
         with:
           path: /tmp/tarballs
-          key: tarballs-${{ matrix.os }}-${{ hashFiles('.github/workflows/*') }}
+          key: ${{ steps.tarball-key.outputs.key }}
       - name: Install Linux dependencies
         run: |
           sudo apt-get update
@@ -157,7 +169,6 @@ jobs:
           /opt/installbuilder/bin/builder check-license
       - name: Get tarballs
         id: get-tarballs
-        if: steps.cache-tarballs.outputs.cache-hit != 'true'
         run: |
           set -euo pipefail
           mkdir -p /tmp/tarballs
@@ -179,9 +190,14 @@ jobs:
           echo "Downloading extra binaries..."
           while read -r url sha; do
             [ -z "$url" ] && continue
-            echo "  -> $url"
-            curl --fail --show-error --silent --retry 3 -L -O "$url"
-            echo "$sha  $(basename "$url")" | sha256sum -c -
+            local_file="$(basename "$url")"
+            if [[ -f "$local_file" ]]; then
+              echo "  -> $url"
+              curl --fail --show-error --silent --retry 3 -L -O "$url"
+            else
+              echo "Using local file $local_file"
+            fi
+            echo "$sha  $local_file" | sha256sum -c -
           done <<< "${{ matrix.extra_binaries }}"
       - name: Build
         id: build
