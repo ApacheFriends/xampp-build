@@ -17,11 +17,11 @@ jobs:
         os: [windows-x64, osx-arm64, linux-x64]
         include:
           - os: windows-x64
-            base_tarball: "https://downloads.sourceforge.net/project/xampp/thirdparties/20260415/tarballs-windows-202206.tgz"
+            base_tarball: "https://sourceforge.net/projects/xampp/files/thirdparties/20260415/tarballs-windows-202206.tgz"
             base_tarball_sha256: "7bacd8f8a8774ad0b76b177c16164591cde4cd26260d0b0690bd6d261e71964f"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/php-8.2.36-Win32-vs16-x64.zip 324a5d297a82e2d8f3748c8a30b61247cb70fa1fc54927f6ccb5d9272ee437f7
-                https://downloads.sourceforge.net/project/xampp/thirdparties/20260415/strawberry-perl-5.42.2.1-64bit-portable.zip 32d83be90cf04b807cfb9477482bc36302cdee6f5b04cf57e81adecbd8f07898
+                https://sourceforge.net/projects/xampp/files/thirdparties/20260415/strawberry-perl-5.42.2.1-64bit-portable.zip 32d83be90cf04b807cfb9477482bc36302cdee6f5b04cf57e81adecbd8f07898
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/httpd-2.4.71-Win64-VS18.zip 44961a929dff16b767b3adbcea55760a942a00239b2891dc55806be34029e1fc
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/mariadb-10.11.19-winx64.zip 398ea30e5036010bbebe01d2b1804280424dcc2626e36d8e95155c04d25a0490
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
@@ -198,15 +198,43 @@ jobs:
           /opt/installbuilder/bin/builder check-license
       - name: Get tarballs
         id: get-tarballs
+        env:
+          SOURCEFORGE_CACHE_SERVER: ${{ secrets.SOURCEFORGE_CACHE_SERVER }}
+          SOURCEFORGE_CACHE_SERVER_AUTH: ${{ secrets.SOURCEFORGE_CACHE_SERVER_AUTH }}
+          SOURCEFORGE_CACHE_SERVER_ENABLED: "true"
         run: |
           set -euo pipefail
+          download_file() {
+            local url="$1"
+            local output="${2:-$(basename "${url%%\?*}")}"
+            local download_url="$url"
+            local args=()
+            if [[ "${SOURCEFORGE_CACHE_SERVER_ENABLED:-true}" == "true" ]] &&
+               [[ -n "${SOURCEFORGE_CACHE_SERVER:-}" ]] &&
+               [[ -n "${SOURCEFORGE_CACHE_SERVER_AUTH:-}" ]]; then
+              case "$url" in
+                https://sourceforge.net/projects/xampp/files/*)
+                  download_url="${SOURCEFORGE_CACHE_SERVER%/}/${url#*://sourceforge.net/}"
+                  if [[ -n "${SOURCEFORGE_CACHE_SERVER_AUTH:-}" ]]; then
+                      args+=(-H "Authorization: ${SOURCEFORGE_CACHE_SERVER_AUTH}")
+                      args+=(-w '%header{cf-cache-status} (Age: %header{age}s)\n%header{x-artifact-id}')
+                  fi
+                  echo "Using download cache"
+                  ;;
+              esac
+            fi
+
+            curl --silent --fail --location --retry 3 --retry-delay 2 --retry-all-errors --show-error \
+              "${args[@]}" \
+              --output "$output" \
+              "$download_url"
+          }
           mkdir -p /tmp/tarballs
           cd /tmp/tarballs/
           BASE_FILE=$(basename '${{ matrix.base_tarball }}')
           if [[ ! -f "/tmp/tarballs/$BASE_FILE" ]]; then
             echo "Downloading base tarball..."
-            curl --fail --show-error --silent --retry 3 -L \
-              -O '${{ matrix.base_tarball }}'
+            download_file '${{ matrix.base_tarball }}'
           else
             echo "Found local file $BASE_FILE"
           fi
@@ -222,7 +250,7 @@ jobs:
             local_file=$(basename "$url")
             if [[ ! -f "$local_file" ]]; then
               echo "Downloading  $local_file from -> $url"
-              curl --fail --show-error --silent --retry 3 -L -o "$local_file" "$url"
+              download_file "$url"
             else
               echo "Using local file $local_file"
             fi
