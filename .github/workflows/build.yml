@@ -25,13 +25,16 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/httpd-2.4.71-Win64-VS18.zip 44961a929dff16b767b3adbcea55760a942a00239b2891dc55806be34029e1fc
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/mariadb-10.11.19-winx64.zip 398ea30e5036010bbebe01d2b1804280424dcc2626e36d8e95155c04d25a0490
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
-                https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-windows-workspace-13-0.zip b8421a8cb3b3f5d17801b6b49241126476a97f20087c69eaa37d5fa6946caf1c
+                https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-windows-workspace-13-1.zip 9d0dd1d10a0297c4f925de32d1eb0575cff1c1ab329807956c644c21d4e05465
                 https://github.com/ApacheFriends/web/releases/download/20261107/xampp-htdocs-windows-20261107.tar.gz e3b8fb3815eb2817944f419a80c2ac7ccbad1abd428b2e1017cd65e64b6bc7b2
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/php-8.3.37-Win32-vs16-x64.zip 07984bdcfd4391888954c2e73b1cf2c0d403cfa5fd8cb32ad60ddcd854c6b7de
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/php-8.4.28-Win32-vs17-x64.zip 59ccaa095d0f0c3fbb9f7e2bfd86713ebac032d5783cc22bc8934e2285629999
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/php-8.5.13-Win32-vs17-x64.zip 792fe1553895ee98f9bc3c9d50c539910f7d0066676a6523207ca91429d4d475
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/php-8.6.0-Win32-vs18-x64.zip daf3639addc12197bfea7aff8797edc78939f5d8809e0cced49d899347c337b0
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/vcredist_x64_2026.exe 9c02c9ed120f671b900e6b9471d890e3b2414117a7e53f4ae2e855466fa2b7c9
+                https://sourceforge.net/projects/xampp/files/xampp-control-panel/xampp-control-3.3.1.zip 53b8acb9667b13c22df970e5bff5856c860a82798231a6648f9c0bbbf36875c4
+                https://sourceforge.net/projects/xampp/files/thirdparties/windows/FileZilla_Server_1.12.6_src.tar.xz c4ef238eee9230b78cfad52f528dd47ef06735e0efeb1aae65d4c7894fc34e84
+                https://sourceforge.net/projects/xampp/files/thirdparties/windows/FileZilla_Server_1.12.6_win64-setup.exe 40b1526d0f5425c15a4c898f7d008664f00208e3ccfdba7447f86d493beb63ba
           - os: osx-arm64
             version: 86
             base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261123/xampp86-osx-arm64-20261123.tar.gz"
