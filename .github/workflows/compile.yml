@@ -32,6 +32,8 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/zlib-1.4.tar.gz 02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584
                 https://sourceforge.net/projects/xampp/files/thirdparties/fpdf19.tgz a9e309cc61743fcdabe6385236d3a328aea046add5d7937a70e6a58311737099
                 https://sourceforge.net/projects/xampp/files/thirdparties/freetype-2.15.0.tar.gz 9186627467a616d9a9e3e574748ac0c45fa77398e6364edef3041a8ba8d92f64
+                https://sourceforge.net/projects/xampp/files/thirdparties/libxml2-2.15.4.tar.xz 98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821
+                https://sourceforge.net/projects/xampp/files/thirdparties/libxslt-1.1.45.tar.xz 9acfe68419c4d06a45c550321b3212762d92f41465062ca4ea19e632ee5d216e
                 https://sourceforge.net/projects/xampp/files/thirdparties/php-8.3.37.tar.gz cdd2ed867cb104ececff7c0292142c807c68a6b6da1b114ead4d586fba628a4f
                 https://sourceforge.net/projects/xampp/files/thirdparties/php-8.4.28.tar.gz deffc88c60fcfb99f683a9f6689e9c91cf41b7cba50bd5f01a232a98c27f2cd4
                 https://sourceforge.net/projects/xampp/files/thirdparties/php-8.5.13.tar.gz 3aeb20a7e667e197929747f76047409196f91f0172357439319cba344df8b3e1
@@ -53,6 +55,8 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/zlib-1.4.tar.gz 02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584
                 https://sourceforge.net/projects/xampp/files/thirdparties/fpdf19.tgz a9e309cc61743fcdabe6385236d3a328aea046add5d7937a70e6a58311737099
                 https://sourceforge.net/projects/xampp/files/thirdparties/freetype-2.15.0.tar.gz 9186627467a616d9a9e3e574748ac0c45fa77398e6364edef3041a8ba8d92f64
+                https://sourceforge.net/projects/xampp/files/thirdparties/libxml2-2.15.4.tar.xz 98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821
+                https://sourceforge.net/projects/xampp/files/thirdparties/libxslt-1.1.45.tar.xz 9acfe68419c4d06a45c550321b3212762d92f41465062ca4ea19e632ee5d216e
                 https://sourceforge.net/projects/xampp/files/thirdparties/php-8.3.37.tar.gz cdd2ed867cb104ececff7c0292142c807c68a6b6da1b114ead4d586fba628a4f
                 https://sourceforge.net/projects/xampp/files/thirdparties/php-8.4.28.tar.gz deffc88c60fcfb99f683a9f6689e9c91cf41b7cba50bd5f01a232a98c27f2cd4
                 https://sourceforge.net/projects/xampp/files/thirdparties/php-8.5.13.tar.gz 3aeb20a7e667e197929747f76047409196f91f0172357439319cba344df8b3e1
