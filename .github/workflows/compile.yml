@@ -22,6 +22,7 @@ jobs:
             base_tarball: "https://sourceforge.net/projects/xampp/files/thirdparties/20261103/tarballs-unix-202611.tgz"
             base_tarball_sha256: "ff671cf2d42de23b9ad5a940345ce7dcb209e52a9176ca5c4c82f5f638c2e2c8"
             extra_binaries: |
+                https://sourceforge.net/projects/xampp/files/thirdparties/icu4c-79.1-sources.tgz 06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99
                 https://sourceforge.net/projects/xampp/files/thirdparties/brotli-1.2.1.tar.gz 98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f
                 https://sourceforge.net/projects/xampp/files/thirdparties/httpd-2.4.71.tar.gz 6b0433674ded858d2ac01e95345935ce127d5d287471762f0a7f10f4969cbfe8
                 https://sourceforge.net/projects/xampp/files/thirdparties/tiff-4.7.2.tar.gz 672bd7d10aee4606171afb864f3570b83340f6a33e2c186dc0512f7145ffdf6a
@@ -43,6 +44,7 @@ jobs:
             base_tarball: "https://sourceforge.net/projects/xampp/files/thirdparties/20261103/tarballs-unix-202611.tgz"
             base_tarball_sha256: "ff671cf2d42de23b9ad5a940345ce7dcb209e52a9176ca5c4c82f5f638c2e2c8"
             extra_binaries: |
+                https://sourceforge.net/projects/xampp/files/thirdparties/icu4c-79.1-sources.tgz 06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99
                 https://sourceforge.net/projects/xampp/files/thirdparties/brotli-1.2.1.tar.gz 98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f
                 https://sourceforge.net/projects/xampp/files/thirdparties/httpd-2.4.71.tar.gz 6b0433674ded858d2ac01e95345935ce127d5d287471762f0a7f10f4969cbfe8
                 https://sourceforge.net/projects/xampp/files/thirdparties/tiff-4.7.2.tar.gz 672bd7d10aee4606171afb864f3570b83340f6a33e2c186dc0512f7145ffdf6a
