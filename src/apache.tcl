@@ -621,7 +621,7 @@ exec @@XAMPP_COMMON_ROOTDIR@@/bin/openssl.bin "$@"
 
         if {[::xampptcl::util::compareVersions $version 7.4.0] >= 0} {
             # New options for PHP 7.4.0
-            lappend list [list --with-libxml=shared,$::opts(libxml2.prefix) --with-pear --enable-gd --with-jpeg --with-libwebp --with-freetype]
+            lappend list [list --with-libxml=shared,$::opts(libxml2.prefix) --with-pear --enable-gd --with-jpeg --with-webp --with-freetype]
         } else {
             lappend list [list --with-libxml-dir=$::opts(libxml2.prefix) --with-gd]
         }
