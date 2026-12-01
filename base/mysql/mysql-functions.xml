@@ -1054,7 +1054,7 @@ installbuilder::setVariable sqlMode [join $sqlMode ,]
             </parameterList>
             <actionList>
                 <iniFileSet file="${mysqlCfgFile}" key="character-set-server" section="mysqld" value="utf8mb4" />
-                <iniFileSet file="${mysqlCfgFile}" key="collation-server" section="mysqld" value="utf8mb4_general_ci" />
+                <iniFileSet file="${mysqlCfgFile}" key="collation-server" section="mysqld" value="utf8mb4_uca1400_ai_ci" />
                 <iniFileSet file="${mysqlCfgFile}" key="default-character-set" section="client" value="utf8mb4" />
             </actionList>
         </actionDefinition>

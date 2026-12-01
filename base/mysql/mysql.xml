@@ -1326,7 +1326,7 @@ Do you want to continue with the installation?</text>
                         <logMessage text="[mysql:post-installation] Configuring database parameters..."/>
                         <iniFileSet file="${mysql_configuration_file}" key="innodb_flush_method" section="mysqld" value="normal" />
                         <iniFileSet file="${mysql_configuration_file}" key="character-set-server" section="mysqld" value="utf8mb4" />
-                        <iniFileSet file="${mysql_configuration_file}" key="collation-server" section="mysqld" value="utf8mb4_general_ci" />
+                        <iniFileSet file="${mysql_configuration_file}" key="collation-server" section="mysqld" value="utf8mb4_uca1400_ai_ci" />
                         <iniFileSet file="${mysql_configuration_file}" key="default-character-set" section="client" value="utf8mb4" />
                     </actionList>
                 </actionGroup>
