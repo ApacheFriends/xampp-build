@@ -277,7 +277,7 @@ bind-address=127.0.0.1
 skip-name-resolve=1
 expire_logs_days=7
 character-set-server=utf8mb4
-collation-server=utf8mb4_unicode_ci
+collation-server=utf8mb4_uca1400_ai_ci
 
 [client]
 port=@@XAMPP_MYSQL_PORT@@
@@ -627,7 +627,7 @@ myisam_sort_buffer_size = 8M
 bind-address = 127.0.0.1
 expire_logs_days=7
 character-set-server=utf8mb4
-collation-server=utf8mb4_unicode_ci
+collation-server=utf8mb4_uca1400_ai_ci
 
 # The following options will be passed to all MySQL clients
 [mysql]
@@ -717,7 +717,7 @@ max_allowed_packet=32M
 bind-address=127.0.0.1
 expire_logs_days=7
 character-set-server=utf8mb4
-collation-server=utf8mb4_unicode_ci
+collation-server=utf8mb4_uca1400_ai_ci
 
 # The default storage engine that will be used when create new tables when
 default-storage-engine=INNODB
