@@ -112,7 +112,6 @@
         <deleteFile path="${installdir}/properties.ini" abortOnError="0" />
         <deleteFile path="${installdir}/xampp-control.ini" abortOnError="0" />
 	<deleteFile path="${installdir}/ctlscript.bat" abortOnError="0" />
-        <deleteFile path="${installdir}/xampp_shell.bat" abortOnError="0" />
         <deleteFile path="${installdir}/xampp-control.log" abortOnError="0" />
 	<deleteFile>
 	    <abortOnError>0</abortOnError>

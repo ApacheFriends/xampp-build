@@ -95,9 +95,6 @@
 		<excludeFiles>*/xampp/apache;*/xampp/mysql;*/xampp/FileZillaFTP;*/xampp/MercuryMail;*/xampp/tomcat;*/xampp/php;*/xampp/perl;*/xampp/phpMyAdmin;*/xampp/webalizer;*/xampp/sendmail</excludeFiles>
 	      </distributionDirectory>
 	    </distributionFileList>
-	    <actionList>
-		<addPathToXamppConsole file="${installdir}/xampp_shell.bat" />
-	    </actionList>
         </folder>
     </folderList>
     <postInstallationActionList>
