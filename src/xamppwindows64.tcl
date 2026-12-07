@@ -416,7 +416,7 @@
         set version [::xampp::php::getXAMPPVersion 82]
         set rev [::xampp::php::getXAMPPRevision 82]
         set vcVersion vs16
-        set opensslVersion 3.0.15
+        set opensslVersion 3.0.22
         set tarballName php-${version}-Win32-${vcVersion}-x64.zip
     }
 }
@@ -430,7 +430,7 @@
         set version [::xampp::php::getXAMPPVersion 83]
         set rev [::xampp::php::getXAMPPRevision 83]
         set vcVersion vs16
-        set opensslVersion 3.0.18
+        set opensslVersion 3.0.22
         set tarballName php-${version}-Win32-${vcVersion}-x64.zip
     }
 }
@@ -444,7 +444,7 @@
         set version [::xampp::php::getXAMPPVersion 84]
         set rev [::xampp::php::getXAMPPRevision 84]
         set vcVersion vs17
-        set opensslVersion 3.0.19
+        set opensslVersion 3.0.22
         set tarballName php-${version}-Win32-${vcVersion}-x64.zip
     }
 }
@@ -457,7 +457,7 @@
         set version [::xampp::php::getXAMPPVersion 85]
         set rev [::xampp::php::getXAMPPRevision 85]
         set vcVersion vs17
-        set opensslVersion 3.5.5
+        set opensslVersion 3.5.9
         set tarballName php-${version}-Win32-${vcVersion}-x64.zip
     }
 }
@@ -472,7 +472,7 @@
         set version [::xampp::php::getXAMPPVersion 86]
         set rev [::xampp::php::getXAMPPRevision 86]
         set vcVersion vs18
-        set opensslVersion 1.1.1p
+        set opensslVersion 4.0.3
         set tarballName php-${version}-Win32-${vcVersion}-x64.zip
     }
 }
