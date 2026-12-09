@@ -319,18 +319,62 @@ jobs:
           signing-policy-slug: '${{ secrets.SIGNPATH_SIGNING_POLICY_SLUG }}'
           github-artifact-id: '${{ steps.upload-unsigned-artifact.outputs.artifact-id }}'
           wait-for-completion: true
-      - name: download signed files
-        env:
-           ARTIFACTS_URL: ${{ steps.sign-request.outputs.signed-artifact-download-url }}
-        id: download-signed-files
+          output-artifact-directory: signed-files
+      - name: list signed files
         run: |
           set -euo pipefail
-          echo "$ARTIFACTS_URL"
-          curl -L -o signed-artifacts.zip "$ARTIFACTS_URL"
-          mkdir signed-files
-          unzip signed-artifacts.zip -d signed-files/
-          find signed-files/
-          sha256sum signed-files/* || true
+          find signed-files/ -type f -print
+          find signed-files/ -type f -exec sha256sum {} \;
+
+      - name: Replace signed EXEs and update checksums
+        run: |
+          set -euo pipefail
+
+          find signed-files -type f -name '*.exe' -print0 |
+            while IFS= read -r -d '' signed_file; do
+              filename="$(basename "$signed_file")"
+
+              original_file="$(find dist -type f -name "$filename" -print -quit)"
+
+              if [[ -z "$original_file" ]]; then
+                echo "ERROR: Original file not found: $filename" >&2
+                exit 1
+              fi
+
+              echo "Replacing $original_file"
+              cp "$signed_file" "$original_file"
+
+              md5="$(md5sum "$original_file" | cut -d ' ' -f 1)"
+              sha1="$(sha1sum "$original_file" | cut -d ' ' -f 1)"
+              sha256="$(sha256sum "$original_file" | cut -d ' ' -f 1)"
+
+              echo "MD5:    $md5"
+              echo "SHA-1:  $sha1"
+              echo "SHA-256: $sha256"
+
+              metadata_file="$(find dist -type f -name "${filename}.yml" -print -quit)"
+
+              if [[ -z "$metadata_file" ]]; then
+                echo "ERROR: Metadata file not found: ${filename}.yml" >&2
+                exit 1
+              fi
+
+              echo "Updating $metadata_file"
+
+              export filename md5 sha1 sha256
+
+              yq -i '
+               (.. | select(has("url") and (.url | contains(strenv(filename))))).checksum_md5 = strenv(md5) |
+               (.. | select(has("url") and (.url | contains(strenv(filename))))).checksum_sha1 = strenv(sha1) |
+               (.. | select(has("url") and (.url | contains(strenv(filename))))).checksum_sha256 = strenv(sha256)
+              ' "$metadata_file"
+            done
+      - name: Upload signed distribution
+        uses: actions/upload-artifact@v7
+        with:
+          name: signed-dist
+          path: dist/
+          if-no-files-found: error
   publish:
     needs: sign-assets
     if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/')
@@ -341,6 +385,7 @@ jobs:
       - name: Download build artifacts
         uses: actions/download-artifact@v8
         with:
+          name: signed-dist
           path: dist
           merge-multiple: true
       - name: Generate metadata for ApacheFriends
