@@ -21,9 +21,9 @@ jobs:
             base_tarball_sha256: "7bacd8f8a8774ad0b76b177c16164591cde4cd26260d0b0690bd6d261e71964f"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/php-8.2.36-Win32-vs16-x64.zip 324a5d297a82e2d8f3748c8a30b61247cb70fa1fc54927f6ccb5d9272ee437f7
-                https://sourceforge.net/projects/xampp/files/thirdparties/20260415/strawberry-perl-5.42.2.1-64bit-portable.zip 32d83be90cf04b807cfb9477482bc36302cdee6f5b04cf57e81adecbd8f07898
+                https://sourceforge.net/projects/xampp/files/thirdparties/strawberry-perl-5.42.3.1-64bit-portable.zip 6a081a811781c30aca51dbc036afd93092af91e3297901f02c17043795a10690
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/httpd-2.4.72-Win64-VS18.zip 12940ba85884332b3cbf6c0e3b03dd74819087df6bc42032b4105b7d847c61a2
-                https://sourceforge.net/projects/xampp/files/thirdparties/windows/mariadb-10.11.19-winx64.zip 398ea30e5036010bbebe01d2b1804280424dcc2626e36d8e95155c04d25a0490
+                https://sourceforge.net/projects/xampp/files/thirdparties/mariadb-10.11.20-winx64.zip aad30008fd9ce30c12366edc6414920d8596e69d7db94de50c63642a6e2982c3
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
                 https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-windows-workspace-13-1.zip 9d0dd1d10a0297c4f925de32d1eb0575cff1c1ab329807956c644c21d4e05465
                 https://github.com/ApacheFriends/web/releases/download/20261107/xampp-htdocs-windows-20261107.tar.gz e3b8fb3815eb2817944f419a80c2ac7ccbad1abd428b2e1017cd65e64b6bc7b2

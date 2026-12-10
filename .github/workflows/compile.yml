@@ -25,6 +25,7 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/icu4c-79.1-sources.tgz 06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99
                 https://sourceforge.net/projects/xampp/files/thirdparties/brotli-1.2.1.tar.gz 98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f
                 https://sourceforge.net/projects/xampp/files/thirdparties/httpd-2.4.72.tar.gz 4eafe4aeb1066a1b070c50752524be8ab2a4fad82958148035bc0d05fcce1eb9
+                https://sourceforge.net/projects/xampp/files/thirdparties/mariadb-10.11.20.tar.gz ac5c003f725950a4cbf9829bd9b191b73f8ab0f2630d6dbc6292fc5244d3c7cb
                 https://sourceforge.net/projects/xampp/files/thirdparties/tiff-4.7.2.tar.gz 672bd7d10aee4606171afb864f3570b83340f6a33e2c186dc0512f7145ffdf6a
                 https://sourceforge.net/projects/xampp/files/thirdparties/libpsl-0.23.3.tar.gz 93941f85a1e7bd593fa94f299233cb5dfc91cd144fd9a78a6ceb75001c5b03be
                 https://sourceforge.net/projects/xampp/files/thirdparties/libzip-1.12.1.tar.gz 3b66fe92cbc768d8d4d16e1427bfb7399e15d9c2795c2fc482e7b30a6332a422
@@ -49,6 +50,7 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/icu4c-79.1-sources.tgz 06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99
                 https://sourceforge.net/projects/xampp/files/thirdparties/brotli-1.2.1.tar.gz 98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f
                 https://sourceforge.net/projects/xampp/files/thirdparties/httpd-2.4.72.tar.gz 4eafe4aeb1066a1b070c50752524be8ab2a4fad82958148035bc0d05fcce1eb9
+                https://sourceforge.net/projects/xampp/files/thirdparties/mariadb-10.11.20.tar.gz ac5c003f725950a4cbf9829bd9b191b73f8ab0f2630d6dbc6292fc5244d3c7cb
                 https://sourceforge.net/projects/xampp/files/thirdparties/tiff-4.7.2.tar.gz 672bd7d10aee4606171afb864f3570b83340f6a33e2c186dc0512f7145ffdf6a
                 https://sourceforge.net/projects/xampp/files/thirdparties/libpsl-0.23.3.tar.gz 93941f85a1e7bd593fa94f299233cb5dfc91cd144fd9a78a6ceb75001c5b03be
                 https://sourceforge.net/projects/xampp/files/thirdparties/libzip-1.12.1.tar.gz 3b66fe92cbc768d8d4d16e1427bfb7399e15d9c2795c2fc482e7b30a6332a422
