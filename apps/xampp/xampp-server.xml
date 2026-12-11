@@ -10,6 +10,7 @@
       <include file="xampp-filezilla.xml"/>
       <include file="xampp-mercury.xml"/>
       <include file="xampp-tomcat.xml"/>
+      <!-- @@XAMPP_OPTIONAL_COMPONENT@@ -->
     </componentList>
     <parameterList>
         <choiceParameter>

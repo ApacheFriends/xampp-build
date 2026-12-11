@@ -104,6 +104,11 @@
             }
         }
     }
+    # The last component packs XAMPP for non-installers, need optionalComponents to be before it to be included in zip
+    public method injectOptionalComponents {args} {
+        set components [linsert $components end-1 {*}$args]
+    }
+
     public method addComponents {args} {
         foreach c $args {
             lappend components $c
@@ -252,7 +257,6 @@
     public variable virtualDiskFormat 1
     public variable supportOVF 1
     public variable extraFilesList {}
-    public variable optionalComponentsIncluded {}
     protected variable deleteRPath 1
     protected variable excludeRPathPattern {}
     protected variable stripBinaries 1
@@ -955,14 +959,12 @@
     }
     # modify the stack components to add any additional optional components before building it out
     public method modifyStackComponents {} {
-        set optionalComponentsIncluded [$be cget -optionalComponents]
-
-        foreach comp $optionalComponentsIncluded {
+        foreach comp [$be cget -optionalComponents] {
             switch -exact -- $comp {
                 "java" - "openjdk" {
-                    # add target specific OpenJDK component
+                    # inject target specific OpenJDK component
                     if {[string match windows* [$be cget -target]]} {
-                        $stack addComponents windows64XamppOpenJDK
+                        $stack injectOptionalComponents windows64XamppOpenJDK
                     }
                     # TODO include linux OpenJDK component
 

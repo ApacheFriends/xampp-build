@@ -116,13 +116,19 @@ proc commandSupportsExtraArgs {cmd} {
     }
 }
 
-# Easy way to add optional components to existing XAMPP stacks OpenJDK, Python, Ruby, Git, etc
-# Prevent huge additional stack matrix to include optional components
-set optionalComponents [list]
-set cleanArgv [list]
+set command [split [lindex $argv 0] =]
+set method [lindex $command 0]
+set args [lindex $command 1]
+set product [lindex $argv 1]
+set target [lindex $argv 2]
 
-for {set i 0} {$i < [llength $argv]} {incr i} {
-    set arg [lindex $argv $i]
+# addComponents parsing
+set startIdx 3
+set optionalComponents [list]
+set cleanArgv [lrange $argv 0 $startIdx-1]
+
+for {set i $startIdx} {$i < [llength $argv]} {incr i} {
+  set arg [lindex $argv $i]
     if {$arg eq "addComponents"} {
         incr i
         set componentsVal [lindex $argv $i]
@@ -138,12 +144,6 @@ for {set i 0} {$i < [llength $argv]} {incr i} {
     }
 }
 set argv $cleanArgv
-
-set command [split [lindex $argv 0] =]
-set method [lindex $command 0]
-set args [lindex $command 1]
-set product [lindex $argv 1]
-set target [lindex $argv 2]
 
 if {[commandSupportsExtraArgs $method]} {
     set extraArgs [lrange $argv 3 end]

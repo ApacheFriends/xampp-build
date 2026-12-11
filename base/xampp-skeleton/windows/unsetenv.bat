@@ -1,0 +1,3 @@
+@echo off
+
+:: @@XAMPP_REMOVE_SYSTEM_ENV_VARIABLE@@

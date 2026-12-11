@@ -70,6 +70,25 @@ if {$::tcl_platform(os) == "SunOS"} {
         }
         return $destDir
     }
+    public method injectSetEnv {varName relativePath} {
+        set env_file [xamppDestDir]/setenv.bat
+        xampptcl::util::substituteParametersInFileRegex $env_file [list \
+          ":: @@XAMPP_ADD_SYSTEM_ENV_VARIABLE@@" "setx $varName %~dp0$relativePath /M\n:: @@XAMPP_ADD_SYSTEM_ENV_VARIABLE@@"] 1
+
+    }
+
+    public method injectUnsetEnv {varName} {
+        set env_file [xamppDestDir]/unsetenv.bat
+        xampptcl::util::substituteParametersInFileRegex $env_file [list \
+          ":: @@XAMPP_REMOVE_SYSTEM_ENV_VARIABLE@@" \
+          "reg delete \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Environment\" /V $varName /F\n:: @@XAMPP_REMOVE_SYSTEM_ENV_VARIABLE@@"] 1
+    }
+
+    public method injectOptionalComponentXML {xamppServerXML injectXMLComponent} {
+        xampptcl::util::substituteParametersInFileRegex $xamppServerXML [list \
+        "<!-- @@XAMPP_OPTIONAL_COMPONENT@@ -->" "<include file=\"$injectXMLComponent\" />\n  <!-- @@XAMPP_OPTIONAL_COMPONENT@@ -->"] 1
+    }
+
     public method copyFromExternalWorkspace {args} {
         eval [list copyFromPrefixExternalWorkspaceToPrefix {} {}] $args
     }

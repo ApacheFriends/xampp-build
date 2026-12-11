@@ -627,13 +627,16 @@
         chain
         file copy -force [file join [$be cget -src] jdk-${version}] [file join $xamppoutputdir openjdk]
         setReadmeVersion OPENJDK ${version}
+
+        # Inject script to add OpenJDK environment variables into setenv.bat
+        injectSetEnv "JAVA_HOME" "openjdk"
+
+        # Inject script to remove OpenJDK environment variables into unsetenv.bat
+        injectUnsetEnv "JAVA_HOME"
     }
 
     public method prepareXmlFiles {} {
-        # must modify the xampp-server.xml to include OpenJDK
-        set endComponentList "</componentList>"
-        set openJDKInjection "  <include file=\"xampp-openjdk.xml\" />\n$endComponentList"
-        xampptcl::util::substituteParametersInFileRegex [file join [$be cget -output] xampp-server.xml] [list $endComponentList $openJDKInjection] 1
+        injectOptionalComponentXML [file join [$be cget -output] xampp-server.xml] "xampp-openjdk.xml"
     }
 }
 
