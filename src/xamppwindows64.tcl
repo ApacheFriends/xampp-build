@@ -612,6 +612,34 @@
     }
 }
 
+::itcl::class windows64XamppOpenJDK {
+  inherit windowsXamppComponent
+    constructor {environment} {
+        chain $environment
+    } {
+        set name windows64XamppOpenJDK
+        set version [versions::get "OpenJDK" 27]
+        set licenseRelativePath {}
+        set tarballName openjdk-${version}_windows-x64_bin.zip
+        set mainComponentXMLName xampp-openjdk
+    }
+    public method install {} {
+        chain
+        file copy -force [file join [$be cget -src] jdk-${version}] [file join $xamppoutputdir openjdk]
+        setReadmeVersion OPENJDK ${version}
+
+        # Inject script to add OpenJDK environment variables into setenv.bat
+        injectSetEnv "JAVA_HOME" "openjdk"
+
+        # Inject script to remove OpenJDK environment variables into unsetenv.bat
+        injectUnsetEnv "JAVA_HOME"
+    }
+
+    public method prepareXmlFiles {} {
+        injectOptionalComponentXML [file join [$be cget -output] xampp-server.xml] "xampp-openjdk.xml"
+    }
+}
+
 ::itcl::class windows64XamppInstallerStack {
     inherit stack
        constructor {environment} {

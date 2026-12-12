@@ -1,0 +1,3 @@
+@echo off
+
+:: @@XAMPP_ADD_SYSTEM_ENV_VARIABLE@@
