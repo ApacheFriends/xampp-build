@@ -38,7 +38,7 @@ jobs:
           - os: osx-arm64
             version: 86
             base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp86-osx-arm64-20261211.tar.gz"
-            base_tarball_sha256: "4f5a232a16ec67d3627b4c46b0e0e08782248c43576e11f748080de251421e19"
+            base_tarball_sha256: "46a0db81fb4e96ebc2fdd1fba09118a2fd2585b72b74a7c8764a0791f20ee96c"
             extra_binaries: |
               https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
               https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-workspace-unix-1.8.8-0.tar.gz e5a23e1379e1196039446ead9646d0c2f55e6032fa2873707354359cf9909e9b
@@ -48,7 +48,7 @@ jobs:
           - os: osx-arm64
             version: 85
             base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp85-osx-arm64-20261211.tar.gz"
-            base_tarball_sha256: "6c85c07143164c9cd3215fe8059780bd513ed11d2da598612f3f1bf09d9a799c"
+            base_tarball_sha256: "284324d33103d228e3be0f26f94c056de894a37b3b6a1331922bd73cbd677fd7"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
                 https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-workspace-unix-1.8.8-0.tar.gz e5a23e1379e1196039446ead9646d0c2f55e6032fa2873707354359cf9909e9b
@@ -58,7 +58,7 @@ jobs:
           - os: osx-arm64
             version: 84
             base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp84-osx-arm64-20261211.tar.gz"
-            base_tarball_sha256: "92a1342849a001b62c4f793660d7ff25be8ac73ff950aec162824392fa277760"
+            base_tarball_sha256: "91488dcccbdde093c37a11f12467fa56211f9333bbf6bd2f4a94da98d99880d6"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
                 https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-workspace-unix-1.8.8-0.tar.gz e5a23e1379e1196039446ead9646d0c2f55e6032fa2873707354359cf9909e9b
@@ -68,7 +68,7 @@ jobs:
           - os: osx-arm64
             version: 83
             base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp83-osx-arm64-20261211.tar.gz"
-            base_tarball_sha256: "062d0303dd07192304fcfd63f77cc80d396f93639730b6ce032c0b01831e6dc8"
+            base_tarball_sha256: "a23e5c910d8c45f25f568d64295b66c9eea617dfe982bf13f14ba882dd228094"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
                 https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-mariadbdata-unix-10.11-0.tar.gz d6a2cc659a5dd03fb887923e9c448471e5c0b9ccd0e4c7ea1af4e5932a650802
@@ -78,7 +78,7 @@ jobs:
           - os: osx-arm64
             version: 82
             base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp82-osx-arm64-20261211.tar.gz"
-            base_tarball_sha256: "a3060edf48badc7c2219574786d3f8f15cfb6cbd45106f002b2c1309cb0914b0"
+            base_tarball_sha256: "63fd1fafaa32e704ba9e60ff1f0b2651b9c5cce48ae9b51434719a26e7269365"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
                 https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-mariadbdata-unix-10.11-0.tar.gz d6a2cc659a5dd03fb887923e9c448471e5c0b9ccd0e4c7ea1af4e5932a650802
@@ -88,7 +88,7 @@ jobs:
           - os: linux-x64
             version: 86
             base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp86-linux-x64-20261211.tar.gz"
-            base_tarball_sha256: "4de7debda9d2fc96e337e6dc4333f3b86315796bc797d857914031c1d2e30c4e"
+            base_tarball_sha256: "b44594a77505d18a96d0c2ed0ee0597bba5191d1a471ab20b06c594354aeaa3d"
             extra_binaries: |
               https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
               https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-mariadbdata-unix-10.11-0.tar.gz d6a2cc659a5dd03fb887923e9c448471e5c0b9ccd0e4c7ea1af4e5932a650802
@@ -98,7 +98,7 @@ jobs:
           - os: linux-x64
             version: 85
             base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp85-linux-x64-20261211.tar.gz"
-            base_tarball_sha256: "06d0fd4e6f370999b2527ea7c966f61ef25a583e553b958978cd8e05ec45a912"
+            base_tarball_sha256: "2d0f00d9d4eeb7970ed959dc1240af906e4fbeeca619a17be187b7d03b4f207b"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
                 https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-mariadbdata-unix-10.11-0.tar.gz d6a2cc659a5dd03fb887923e9c448471e5c0b9ccd0e4c7ea1af4e5932a650802
@@ -108,7 +108,7 @@ jobs:
           - os: linux-x64
             version: 84
             base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp84-linux-x64-20261211.tar.gz"
-            base_tarball_sha256: "f836b22d13a7492804efd09276e7835c8a28726012bc71db58b0db22ade3296b"
+            base_tarball_sha256: "34d761a7c8b17203190a6ac8943d015f411edccd52a13714ae93064df5fe7c78"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
                 https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-mariadbdata-unix-10.11-0.tar.gz d6a2cc659a5dd03fb887923e9c448471e5c0b9ccd0e4c7ea1af4e5932a650802
@@ -118,7 +118,7 @@ jobs:
           - os: linux-x64
             version: 83
             base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp83-linux-x64-20261211.tar.gz"
-            base_tarball_sha256: "f4b7c250ccf3d6236d0838e5ea8f7a12e30c977f7a99fd4d86e5fdc0cb682e84"
+            base_tarball_sha256: "96a84292c7ea2bdb0f4d1f3425e59d219b095bac833f563cc77f360e018f69ad"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
                 https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-mariadbdata-unix-10.11-0.tar.gz d6a2cc659a5dd03fb887923e9c448471e5c0b9ccd0e4c7ea1af4e5932a650802
@@ -128,7 +128,7 @@ jobs:
           - os: linux-x64
             version: 82
             base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp82-linux-x64-20261211.tar.gz"
-            base_tarball_sha256: "f43df9f0eb93f9397d0844c204cd654dd513ef3d2f84ea91ab80ca3bbca3c3ca"
+            base_tarball_sha256: "b318a80f1800d6b1b7445008f7aacf7d10b265c3113c8dfbbebd0bfe0a378087"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
                 https://sourceforge.net/projects/xampp/files/xampp-skeleton/xampp-mariadbdata-unix-10.11-0.tar.gz d6a2cc659a5dd03fb887923e9c448471e5c0b9ccd0e4c7ea1af4e5932a650802
