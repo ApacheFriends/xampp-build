@@ -37,7 +37,7 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/windows/FileZilla_Server_1.12.6_win64-setup.exe 40b1526d0f5425c15a4c898f7d008664f00208e3ccfdba7447f86d493beb63ba
           - os: osx-arm64
             version: 86
-            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp86-osx-arm64-20261211.tar.gz"
+            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp86-osx-arm64-20261210.tar.gz"
             base_tarball_sha256: "a94de34e2d0be25389bb3a8c369beacf41180d62c62f9e305446726e39b4e815"
             extra_binaries: |
               https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
@@ -47,7 +47,7 @@ jobs:
               https://sourceforge.net/projects/xampp/files/thirdparties/phpMyAdmin-5.2.3-all-languages.zip 2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f
           - os: osx-arm64
             version: 85
-            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp85-osx-arm64-20261211.tar.gz"
+            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp85-osx-arm64-20261210.tar.gz"
             base_tarball_sha256: "aa3062e5931db37a9022ba947adcb6616bce1231201f66fae977e1588e390f3d"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
@@ -57,7 +57,7 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/phpMyAdmin-5.2.3-all-languages.zip 2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f
           - os: osx-arm64
             version: 84
-            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp84-osx-arm64-20261211.tar.gz"
+            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp84-osx-arm64-20261210.tar.gz"
             base_tarball_sha256: "e20bc530d81f66008129ce5fdaf6d5a2f5f5a2a853dfecb45ca58516444428e3"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
@@ -67,7 +67,7 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/phpMyAdmin-5.2.3-all-languages.zip 2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f
           - os: osx-arm64
             version: 83
-            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp83-osx-arm64-20261211.tar.gz"
+            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp83-osx-arm64-20261210.tar.gz"
             base_tarball_sha256: "d2458be24bb1514aab71ca5052e811efeebde9048869270915e82e7012819f4b"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
@@ -77,7 +77,7 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/phpMyAdmin-5.2.3-all-languages.zip 2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f
           - os: osx-arm64
             version: 82
-            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp82-osx-arm64-20261211.tar.gz"
+            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp82-osx-arm64-20261210.tar.gz"
             base_tarball_sha256: "128295a34b279b1d9fd56d0ef569c11958ac7f323605ceb36c1ad6ea1b70518f"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
@@ -87,7 +87,7 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/phpMyAdmin-5.2.3-all-languages.zip 2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f
           - os: linux-x64
             version: 86
-            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp86-linux-x64-20261211.tar.gz"
+            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp86-linux-x64-20261210.tar.gz"
             base_tarball_sha256: "b93c63460c3b43ee41c28b29e8bc7b9711c8baaac77c73e6bdbc949498988cf5"
             extra_binaries: |
               https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
@@ -97,7 +97,7 @@ jobs:
               https://sourceforge.net/projects/xampp/files/thirdparties/phpMyAdmin-5.2.3-all-languages.zip 2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f
           - os: linux-x64
             version: 85
-            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp85-linux-x64-20261211.tar.gz"
+            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp85-linux-x64-20261210.tar.gz"
             base_tarball_sha256: "87b63928615502bd02c1a4130d1371afa07da2df1fe5f127c549cacfd02ea408"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
@@ -107,7 +107,7 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/phpMyAdmin-5.2.3-all-languages.zip 2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f
           - os: linux-x64
             version: 84
-            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp84-linux-x64-20261211.tar.gz"
+            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp84-linux-x64-20261210.tar.gz"
             base_tarball_sha256: "24451bbba678463a7dc8c1e5db0171a0a24127410c5864d21d7e808d53b156a1"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
@@ -117,7 +117,7 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/phpMyAdmin-5.2.3-all-languages.zip 2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f
           - os: linux-x64
             version: 83
-            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp83-linux-x64-20261211.tar.gz"
+            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp83-linux-x64-20261210.tar.gz"
             base_tarball_sha256: "fa42d4cadd4796eff306cbc8ad0d7b2be5e54e6144edafb0c80020189b707fcf"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
@@ -127,7 +127,7 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/phpMyAdmin-5.2.3-all-languages.zip 2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f
           - os: linux-x64
             version: 82
-            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp82-linux-x64-20261211.tar.gz"
+            base_tarball: "https://github.com/ApacheFriends/xampp-build/releases/download/tarballs/20261211/xampp82-linux-x64-20261210.tar.gz"
             base_tarball_sha256: "8c88909a272ec0dce8b41f6dc87a64c30164d00580e2eb7f6150bc979e5a9bf2"
             extra_binaries: |
                 https://sourceforge.net/projects/xampp/files/thirdparties/20261103/curl-ca-bundle-2026-11-05.crt 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
