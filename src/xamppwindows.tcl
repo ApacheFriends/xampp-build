@@ -1006,7 +1006,7 @@ mssql.secure_connection=Off"
         chain $environment
     } {
         set name windowsXamppTomcat
-        set version [versions::get "Tomcat" "85"]
+        set version [versions::get "Tomcat" 11]
         set licenseRelativePath {}
         set tarballName apache-tomcat-${version}-windows-x86.zip
         set mainComponentXMLName xampp-tomcat

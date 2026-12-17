@@ -588,7 +588,7 @@
         chain $environment
     } {
         set name windows64XamppTomcat
-        set version [versions::get "Tomcat" "85"]
+        set version [versions::get "Tomcat" 11]
         set licenseRelativePath {}
         set dirName tomcat
         set tarballName apache-tomcat-${version}-windows-x64.zip
