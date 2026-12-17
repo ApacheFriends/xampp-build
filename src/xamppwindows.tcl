@@ -935,9 +935,9 @@ mssql.secure_connection=Off"
         chain $environment
     } {
         set name windowsXamppPhpADODB
-        set version 518a
+        set version 5.22.12
         set licenseRelativePath {}
-        set tarballName adodb${version}.zip
+        set tarballName adodb-${version}.zip
         set mainComponentXMLName xampp-php
     }
     public method install {} {
