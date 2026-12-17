@@ -36,11 +36,11 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/freetype-2.15.0.tar.gz 9186627467a616d9a9e3e574748ac0c45fa77398e6364edef3041a8ba8d92f64
                 https://sourceforge.net/projects/xampp/files/thirdparties/libxml2-2.15.4.tar.xz 98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821
                 https://sourceforge.net/projects/xampp/files/thirdparties/libxslt-1.1.45.tar.xz 9acfe68419c4d06a45c550321b3212762d92f41465062ca4ea19e632ee5d216e
-                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.3.37.tar.gz cdd2ed867cb104ececff7c0292142c807c68a6b6da1b114ead4d586fba628a4f
-                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.4.28.tar.gz deffc88c60fcfb99f683a9f6689e9c91cf41b7cba50bd5f01a232a98c27f2cd4
-                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.5.13.tar.gz 3aeb20a7e667e197929747f76047409196f91f0172357439319cba344df8b3e1
-                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.2.36.tar.gz c871dbdc1cd3d898e48632c8b5fcc73f1b0e1cbb15ef816579ced7f2ae1696a8
-                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.6.0.tar.gz 62337dccde3d9fcc39797d4529f42637613036eaf3875353c206874e5813a3c1
+                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.3.38.tar.gz ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e
+                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.4.29.tar.gz af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a
+                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.5.14.tar.gz d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1
+                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.2.37.tar.gz 39f30a037ac1370d4bc4a656d40f73c4997b83bcabebb458c4f64a23e97f2ee1
+                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.6.1.tar.gz 32684d9c10e9a412d7eec42697010f08eeef7fa225f28fef20fda95740c24018
 
           - os: osx-arm64
             runner: macos-15
@@ -61,11 +61,11 @@ jobs:
                 https://sourceforge.net/projects/xampp/files/thirdparties/freetype-2.15.0.tar.gz 9186627467a616d9a9e3e574748ac0c45fa77398e6364edef3041a8ba8d92f64
                 https://sourceforge.net/projects/xampp/files/thirdparties/libxml2-2.15.4.tar.xz 98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821
                 https://sourceforge.net/projects/xampp/files/thirdparties/libxslt-1.1.45.tar.xz 9acfe68419c4d06a45c550321b3212762d92f41465062ca4ea19e632ee5d216e
-                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.3.37.tar.gz cdd2ed867cb104ececff7c0292142c807c68a6b6da1b114ead4d586fba628a4f
-                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.4.28.tar.gz deffc88c60fcfb99f683a9f6689e9c91cf41b7cba50bd5f01a232a98c27f2cd4
-                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.5.13.tar.gz 3aeb20a7e667e197929747f76047409196f91f0172357439319cba344df8b3e1
-                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.2.36.tar.gz c871dbdc1cd3d898e48632c8b5fcc73f1b0e1cbb15ef816579ced7f2ae1696a8
-                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.6.0.tar.gz 62337dccde3d9fcc39797d4529f42637613036eaf3875353c206874e5813a3c1
+                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.3.38.tar.gz ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e
+                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.4.29.tar.gz af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a
+                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.5.14.tar.gz d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1
+                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.2.37.tar.gz 39f30a037ac1370d4bc4a656d40f73c4997b83bcabebb458c4f64a23e97f2ee1
+                https://sourceforge.net/projects/xampp/files/thirdparties/php-8.6.1.tar.gz 32684d9c10e9a412d7eec42697010f08eeef7fa225f28fef20fda95740c24018
 
           # Extremelly slow on macos-15-intel and fails. We should investigate crosscompiling on ARM
           # - os: osx-x64
