@@ -470,7 +470,7 @@
         chain $environment
     } {
         set name windows64XamppCurl
-        set version 8.19.0_1
+        set version 8.24.0_1
         set licenseRelativePath {}
         set tarballName curl-${version}-win64-mingw
         set cacertificatesVersion [getVtrackerField cacertificates version frameworks]
