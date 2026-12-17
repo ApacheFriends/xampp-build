@@ -1333,7 +1333,7 @@ UseFtpUsers}]
             copyFromPrefixWorkspace windows setup_xampp.bat
             copyFromPrefixWorkspace windows passwords.txt
             # XAMPP Installer used to write xampp_shell.bat
-            copyFromPrefixWorkspace windows xampp_shell.bat
+            copyFromPrefixWorkspace windows xampp_shell.bat setenv.bat unsetenv.bat
 
             setReadmeVersion CONTROL_PANEL ${controlPanelVersion}
             # The version was picked from the current xampp-windows-workspace
