@@ -736,7 +736,7 @@ extension=php_ftp.dll}]
             {;extension=pdo_mysql} {extension=pdo_mysql} \
             {;extension=php_pdo_sqlite.dll} {extension=php_pdo_sqlite.dll} \
             {;extension=pdo_sqlite} {extension=pdo_sqlite} \
-            {;include_path = ".:/php/includes"} {include_path = \xampp\php\PEAR} \
+            {;extension=zip} {extension=zip} \
             {;curl.cainfo =} {curl.cainfo = "\xampp\apache\bin\curl-ca-bundle.crt"} \
             {;openssl.cafile=} {openssl.cafile = "\xampp\apache\bin\curl-ca-bundle.crt"} \
             {; Module Settings ;
