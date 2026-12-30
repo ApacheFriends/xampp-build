@@ -687,6 +687,10 @@
             file copy -force $f [file join $xamppoutputdir apache bin]
         }
 
+        # write php version to XAMPP file for easier PHP switching
+        set fp [open "[file join $xamppoutputdir php VERSION-$version.txt]" "w"]
+        close $fp
+
         phpiniSubstitutions
         copyFilesFromWorkspace
     }

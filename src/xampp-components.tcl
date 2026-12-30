@@ -3051,6 +3051,10 @@ $cfg['Servers'][$i]['favorite'] = 'pma__favorite';} \
             }
             # Copy php.ini from php-production.ini
             file copy -force [srcdir]/php.ini-production [$be cget -output]/etc/php.ini
+
+            # write php version to XAMPP file for easier PHP switching
+            set fp [open "[file join [$be cget -output] php VERSION-$version.txt]" "w"]
+            close $fp
         }
     }
     ::itcl::class php74 {
