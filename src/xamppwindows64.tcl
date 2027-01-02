@@ -574,6 +574,52 @@
     }
 }
 
+::itcl::class windowsXamppPhpPie {
+  inherit windowsXamppComponent
+    constructor {environment} {
+        chain $environment
+    } {
+        set name pie
+        set version 1.6.4
+        set licenseRelativePath {}
+        set mainComponentXMLName xampp-php
+    }
+    public method install {} {
+        file mkdir [xamppDestDir]
+        copyFilesFromWorkspace
+    }
+    public method copyFilesFromWorkspace {} {
+        # pie.phar pie.bat inside php/
+        copyFromPrefixWorkspaceToPrefix windows php pie.bat
+        copyFromWorkspaceToPrefix php pie.phar
+    }
+}
+
+
+# Composer needs composer.phar to run, version is not included in filename
+::itcl::class windowsXamppPhpComposer {
+  inherit windowsXamppComponent
+    constructor {environment} {
+        chain $environment
+    } {
+        set name composer
+        # use for tracking composer version bundled
+        set version 2.11.4
+        set licenseRelativePath {}
+        set mainComponentXMLName xampp-php
+    }
+    public method install {} {
+        file mkdir [xamppDestDir]
+        copyFilesFromWorkspace
+    }
+    public method copyFilesFromWorkspace {} {
+        # composer.phar/bat inside php/ and config.json inside composer/
+        copyFromPrefixWorkspaceToPrefix windows php composer.bat
+        copyFromWorkspaceToPrefix php composer.phar
+        copyFromWorkspaceToPrefix composer config.json keys.dev.pub keys.tags.pub
+    }
+}
+
 ::itcl::class windows64XamppTomcat {
   inherit windowsXamppComponent
     constructor {environment} {
@@ -725,8 +771,8 @@
 	    windows64XamppPhpAddons \
 	    windowsXamppPhpMyAdmin \
 	    windows64XamppCurl \
-	    windowsXamppPhpPear \
-	    windowsXamppPhpADODB \
+	    windowsXamppPhpComposer \
+        windowsXamppPhpPie \
 	    windows64XamppTomcat \
 	    windowsXamppWebalizer \
 	    windowsXamppWebalizerAddons \
@@ -789,8 +835,8 @@
 	    windows64XamppPhpAddons \
 	    windowsXamppPhpMyAdmin \
 	    windows64XamppCurl \
-	    windowsXamppPhpPear \
-	    windowsXamppPhpADODB \
+	    windowsXamppPhpComposer \
+        windowsXamppPhpPie \
 	    windows64XamppTomcat \
 	    windowsXamppWebalizer \
 	    windowsXamppWebalizerAddons \
@@ -821,8 +867,8 @@
 	    windows64XamppPhpAddons \
 	    windowsXamppPhpMyAdmin \
 	    windows64XamppCurl \
-	    windowsXamppPhpPear \
-	    windowsXamppPhpADODB \
+	    windowsXamppPhpComposer \
+        windowsXamppPhpPie \
 	    windows64XamppTomcat \
 	    windowsXamppWebalizer \
 	    windowsXamppWebalizerAddons \
@@ -977,8 +1023,8 @@
 	    windowsXamppPerlAddons \
 	    windows64XamppPhp82 \
 	    windowsXamppPhpAddons \
-	    windowsXamppPhpPear \
-	    windowsXamppPhpADODB \
+	    windowsXamppPhpComposer \
+        windowsXamppPhpPie \
 	    windowsXamppPhpMyAdmin \
 	    windows64XamppCurl \
 	    windows64XamppTomcat \

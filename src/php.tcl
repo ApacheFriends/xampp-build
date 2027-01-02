@@ -78,7 +78,7 @@ proc pearProgram {name args} {
         set tarballName php-${version}-Win32-VC14-x64
         set ::opts(php.version) $version
         set licenseRelativePath license.txt
-        set includePear 1
+        set includePear 0
         lappend additionalFileList vcredist_x64_2008.exe vcredist_x64_2012.exe vcredist_x64_2015.exe vcredist_x64_2017.exe vcredist_x64_2019.exe vcredist_x64_2022.exe vcredist_x64_2026.exe lamp56.tar.gz php/php5apache2_4.dll composer-$composerVersion.phar composer-license.txt windowstools/vcredist/msvcr110.dll windowstools/vcredist/msvcp110.dll
     }
     public method extractDirectory {} {
@@ -238,7 +238,7 @@ proc pearProgram {name args} {
     } {
         set version [versions::get "PHP" 74]
         set tarballName php-${version}-Win32-VC14-x64
-        set includePear 1
+        set includePear 0
     }
 }
 
@@ -249,7 +249,7 @@ proc pearProgram {name args} {
     } {
         set version [versions::get "PHP" 80]
         set tarballName php-${version}-Win32-VS16-x64
-        set includePear 1
+        set includePear 0
     }
 }
 
@@ -260,7 +260,7 @@ proc pearProgram {name args} {
     } {
         set version [versions::get "PHP" 81]
         set tarballName php-${version}-Win32-VS16-x64
-        set includePear 1
+        set includePear 0
     }
 }
 
@@ -271,7 +271,7 @@ proc pearProgram {name args} {
     } {
         set version [versions::get "PHP" 82]
         set tarballName php-${version}-Win32-VS16-x64
-        set includePear 1
+        set includePear 0
     }
 }
 
@@ -282,7 +282,7 @@ proc pearProgram {name args} {
     } {
         set version [versions::get "PHP" 83]
         set tarballName php-${version}-Win32-VS16-x64
-        set includePear 1
+        set includePear 0
     }
 }
 
@@ -293,7 +293,7 @@ proc pearProgram {name args} {
     } {
         set version [versions::get "PHP" 84]
         set tarballName php-${version}-Win32-VS16-x64
-        set includePear 1
+        set includePear 0
     }
 }
 
@@ -304,7 +304,7 @@ proc pearProgram {name args} {
     } {
         set version [versions::get "PHP" 85]
         set tarballName php-${version}-Win32-VS17-x64
-        set includePear 1
+        set includePear 0
     }
 }
 
@@ -315,7 +315,7 @@ proc pearProgram {name args} {
     } {
         set version [versions::get "PHP" 86]
         set tarballName php-${version}-Win32-VS18-x64
-        set includePear 1
+        set includePear 0
     }
 }
 
