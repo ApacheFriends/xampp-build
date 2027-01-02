@@ -281,18 +281,10 @@
 
     public method install {} {
         chain
-        file copy -force [file join [$be cget -src] windowsXamppPhp] [file join $xamppoutputdir php]
-        file copy -force [file join [$be cget -src] windowsXamppPhp php.ini-development] [file join $xamppoutputdir php php.ini]
 
-        foreach f [glob -directory [file join [$be cget -src] windowsXamppPhp] icu*.dll libsasl.dll] {
-            file copy -force $f [file join $xamppoutputdir apache bin]
-        }
-
-        phpiniSubstitutions
-        copyFilesFromWorkspace
-	setReadmeVersion PHP "$version (${vcVersion} X86 64bit thread safe)"
-	# SSL is determined by PHP version, so best to set it here
-	setReadmeVersion OPENSSL ${opensslVersion}
+        setReadmeVersion PHP "$version (${vcVersion} X86 64bit thread safe)"
+        # SSL is determined by PHP version, so best to set it here
+        setReadmeVersion OPENSSL ${opensslVersion}
     }
 }
 
